@@ -1,5 +1,5 @@
 # Agile-Team-Project.
-# fake news detection system# Fake News Detection System
+# Fake News Detection System
 
 ## Project Description
 This project is developed as part of an Agile
